@@ -1,0 +1,4 @@
+This is my first file handling program
+ WElcome students
+Name: Aravind
+Age: 23
