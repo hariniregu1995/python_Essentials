@@ -45,7 +45,7 @@ match num:
         print("Number not found")
 day="Tuesday55"
 match day:
-    case "Monday":
+    case "Monday45":
         print("Start of the week")
     case "Friday":
         print("End of the week")
